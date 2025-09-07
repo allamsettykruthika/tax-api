@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tax Calculator</title>
+</head>
+<body>
+  <h1>Tax Calculator</h1>
+
+  <form id="taxForm">
+    <label>Name:</label>
+    <input type="text" id="name" required><br><br>
+
+    <label>Email:</label>
+    <input type="email" id="email" required><br><br>
+
+    <label>Income:</label>
+    <input type="number" id="income" required><br><br>
+
+    <label>Deductions:</label>
+    <input type="number" id="deductions" value="0"><br><br>
+
+    <button type="submit">Calculate Tax</button>
+  </form>
+
+  <h3 id="result"></h3>
+
+  <script src="script.js"></script>
+</body>
+</html>
